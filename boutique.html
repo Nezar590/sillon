@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1730">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="preview-shim.js"></script>
+<link rel="stylesheet" href="main.css">
+<script src="product-art.js" defer></script>
+<script src="app.js" defer></script>
+
+<title>Boutique — SILLON</title>
+<meta name="description" content="Le catalogue SILLON : l’accessoire magnétique 3-en-1 pour iPhone, avec coque, porte-cartes et batterie externe.">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="SILLON — accueil">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="2" width="20" height="22" rx="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 7v12M13 7v12M17 7v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span>SILLON</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="index.html#concept">Notre concept</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <button class="icon-btn" id="search-btn" type="button" aria-label="Rechercher">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <a class="icon-btn" href="compte.html" aria-label="Mon compte">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>
+    </a>
+    <a class="icon-btn" href="panier.html" aria-label="Panier">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="badge" id="cart-badge" hidden>0</span>
+    </a>
+    <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+<dialog class="search" id="search" aria-label="Rechercher sur le site">
+  <div class="search__in">
+    <label class="sr-only" for="search-input">Rechercher</label>
+    <input id="search-input" type="search" placeholder="Rechercher un produit, une page…" autocomplete="off">
+    <ul></ul>
+  </div>
+</dialog>
+
+<main id="main">
+  <div class="wrap page-head">
+    <p class="eyebrow">Boutique</p>
+    <h1>Le catalogue.</h1>
+    <p class="lead">Notre premier accessoire pour iPhone. D’autres produits viendront s’ajouter ici.</p>
+  </div>
+  <div class="wrap" style="padding-bottom:var(--section-y)">
+    <div class="grid grid--3" id="catalog" aria-live="polite"><p class="muted">Chargement…</p></div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="2" width="20" height="22" rx="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 7v12M13 7v12M17 7v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>SILLON</span></a>
+        <p style="margin-top:1rem;max-width:32ch">Accessoires premium pour iPhone, conçus pour réunir l’essentiel en un seul geste.</p>
+      </div>
+      <div>
+        <h2>Boutique</h2>
+        <ul><li><a href="boutique.html">Tous les produits</a></li><li><a href="index.html#concept">Notre concept</a></li><li><a href="panier.html">Panier</a></li><li><a href="compte.html">Mon compte</a></li></ul>
+      </div>
+      <div>
+        <h2>Aide</h2>
+        <ul><li><a href="faq.html">FAQ</a></li><li><a href="livraison-retours.html">Livraison et retours</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html">À propos</a></li></ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul><li>contact@sillon.example</li><li>Réponse sous 48 h</li></ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© <span id="year">2026</span> Sillon (projet étudiant) — Projet de cours fictif, aucune vente réelle.</span>
+      <span><a href="legal-mentions.html">Mentions légales</a> · <a href="legal-cgv.html">CGV</a> · <a href="legal-privacy.html">Confidentialité</a></span>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="shop.js" defer></script>
+</body>
+</html>

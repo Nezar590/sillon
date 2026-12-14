@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1730">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="preview-shim.js"></script>
+<link rel="stylesheet" href="main.css">
+<script src="product-art.js" defer></script>
+<script src="app.js" defer></script>
+
+<title>SILLON — La coque, le porte-cartes et la batterie d’un seul geste</title>
+<meta name="description" content="Une coque argentée striée et un module magnétique amovible qui réunit porte-cartes et batterie externe. L’accessoire 3-en-1 pour iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SILLON — Accessoire magnétique 3-en-1 pour iPhone">
+<meta property="og:description" content="Coque, porte-cartes et batterie externe réunis dans un seul module magnétique.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="SILLON — accueil">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="2" width="20" height="22" rx="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 7v12M13 7v12M17 7v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span>SILLON</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="index.html#concept">Notre concept</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <button class="icon-btn" id="search-btn" type="button" aria-label="Rechercher">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <a class="icon-btn" href="compte.html" aria-label="Mon compte">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>
+    </a>
+    <a class="icon-btn" href="panier.html" aria-label="Panier">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="badge" id="cart-badge" hidden>0</span>
+    </a>
+    <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+<dialog class="search" id="search" aria-label="Rechercher sur le site">
+  <div class="search__in">
+    <label class="sr-only" for="search-input">Rechercher</label>
+    <input id="search-input" type="search" placeholder="Rechercher un produit, une page…" autocomplete="off">
+    <ul></ul>
+  </div>
+</dialog>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow reveal">Accessoire magnétique pour iPhone</p>
+        <h1 id="hero-title" class="reveal" style="--d:1">Tout l’essentiel. Un seul module.</h1>
+        <p class="lead reveal" style="--d:2">Une coque argentée striée, un porte-cartes et une batterie externe réunis dans un module qui se fixe et se retire d’un geste.</p>
+        <div class="btn-row reveal" style="--d:3">
+          <a class="btn" href="produit-module-3en1.html">Découvrir le produit</a>
+          <a class="btn btn--ghost" href="#technologie">Explorer la technologie</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero__art reveal" id="hero-art" style="--d:2">
+          <div class="hero__float" id="hero-float"></div>
+          <div class="hero__shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TROIS FONCTIONS -->
+  <section class="section" id="concept" aria-labelledby="trio-title">
+    <div class="wrap">
+      <p class="eyebrow reveal">Le concept</p>
+      <h2 id="trio-title" class="reveal" style="max-width:16ch">Trois fonctions, un seul accessoire.</h2>
+      <p class="lead reveal">Pas de porte-cartes d’un côté et de batterie de l’autre : tout vit dans un seul module, cohérent avec la coque.</p>
+      <div class="trio" style="margin-top:3rem">
+        <div class="trio__stage" id="trio-stage" data-step="1"><div class="trio__img" data-for="1"></div><div class="trio__img" data-for="2"></div><div class="trio__img" data-for="3"></div></div>
+        <div class="trio__steps">
+          <article class="step is-active" data-step="1">
+            <p class="step__n">01 — PROTECTION</p>
+            <h3>Une coque au design métallique strié.</h3>
+            <p class="muted">Finition argent brossé et larges rainures verticales sur toute la face extérieure. L’aluminium protège les bords et la plaque photo de votre iPhone.</p>
+          </article>
+          <article class="step" data-step="2">
+            <p class="step__n">02 — RANGEMENT</p>
+            <h3>Un compartiment pour vos cartes essentielles.</h3>
+            <p class="muted">Un logement intégré au module pour emporter l’indispensable : trois cartes, sans portefeuille. Elles se glissent et se sortent d’un doigt.</p>
+          </article>
+          <article class="step" data-step="3">
+            <p class="step__n">03 — ÉNERGIE</p>
+            <h3>Une batterie externe dans le même module.</h3>
+            <p class="muted">Rechargeable par USB-C, avec des indicateurs LED. Le module ne forme qu’un seul bloc : un geste suffit pour le retirer.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VUES -->
+  <section class="section section--grey" id="vues" aria-labelledby="vues-title">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:3rem">
+        <p class="eyebrow reveal">Sous tous les angles</p>
+        <h2 id="vues-title" class="reveal">Regardez-le de près.</h2>
+        <p class="lead reveal">Changez d’angle avec les vignettes, les flèches du clavier ou en glissant du doigt. Chaque vue garde les mêmes proportions et les mêmes rainures.</p>
+      </div>
+      <div class="viewer reveal" id="viewer"><div class="viewer__stage"></div><div class="thumbs"></div></div>
+      <p class="placeholder-note">Visuels de concept.</p>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGIE MAGNÉTIQUE -->
+  <section class="section section--night mag" id="technologie" aria-labelledby="mag-title">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow reveal">Technologie magnétique</p>
+        <h2 id="mag-title" class="reveal">Il se fixe. Il se retire.</h2>
+        <p class="lead reveal">Faites défiler la page, ou utilisez le curseur, pour voir le module se détacher de la coque.</p>
+      </div>
+      <div class="mag__stage" id="mag-stage">
+        <div class="mag__layer mag__phone" data-art="phone"></div>
+        <div class="mag__layer mag__ring" data-art="ring"></div>
+        <div class="mag__layer mag__module" data-art="module"></div>
+      </div>
+      <div class="mag__control">
+        <label for="mag-range">Détaché</label>
+        <input type="range" id="mag-range" min="0" max="100" value="0">
+        <span aria-hidden="true">Fixé</span>
+      </div>
+      <div class="mag__labels">
+        <div><h3>Smartphone et coque</h3><p class="muted">La coque reçoit le module sur sa face arrière, avec les mêmes rainures verticales.</p></div>
+        <div><h3>Système magnétique</h3><p class="muted">Des aimants maintiennent le module en place et le laissent se retirer d’un geste, sans outil ni clip.</p></div>
+        <div><h3>Module batterie et porte-cartes</h3><p class="muted">Un seul bloc amovible : vous gardez cartes et énergie ensemble, ou vous le retirez pour la journée.</p></div>
+      </div>
+      <p class="muted center" style="margin-top:2.5rem;font-size:.92rem">Compatible avec les iPhone 15, 16 et 17, versions Pro et Pro Max comprises. iPhone 13 et 14 : bientôt. <a href="produit-module-3en1.html#compatibilite">Voir tous les modèles</a></p>
+    </div>
+  </section>
+
+  <!-- BATTERIE -->
+  <section class="section" id="batterie" aria-labelledby="bat-title">
+    <div class="wrap">
+      <div class="grid grid--2" style="align-items:center;gap:3rem">
+        <div>
+          <p class="eyebrow reveal">Énergie</p>
+          <h2 id="bat-title" class="reveal">Une batterie intégrée au module.</h2>
+          <p class="lead reveal">Elle se recharge par un port USB-C et affiche son niveau avec des indicateurs LED.</p>
+          <table class="specs reveal" id="battery-specs" aria-label="Caractéristiques de la batterie"><tbody></tbody></table>
+          
+        </div>
+        <div class="grid">
+          <figure class="card reveal" style="margin:0"><div id="ph-ports"></div><figcaption><h3 style="margin-top:1rem">Indicateurs LED et port USB-C</h3><p class="muted">Le niveau du module se lit d’un coup d’œil, et il se recharge avec un câble USB-C.</p></figcaption></figure>
+          <figure class="card reveal" style="margin:0;--d:1"><div id="ph-detail"></div><figcaption><h3 style="margin-top:1rem">Rainures et finition</h3><p class="muted">Le même motif strié sur la coque et sur le module, avec un logo discret.</p></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÉCAUTIONS -->
+  <section class="section section--grey" aria-labelledby="safe-title">
+    <div class="wrap narrow">
+      <p class="eyebrow reveal">Conception responsable</p>
+      <h2 id="safe-title" class="reveal">Des cartes et une batterie dans le même module, sans compromis.</h2>
+      <p class="lead reveal" style="max-width:none">Réunir ces deux fonctions demande de la rigueur. Voici comment le module est pensé.</p>
+      <div class="grid grid--2 reveal" style="margin-top:2rem">
+        <div class="card"><h3>Batterie protégée</h3><p class="muted">Un circuit de protection contre la surcharge, la surchauffe et les courts-circuits.</p></div>
+        <div class="card"><h3>Cartes à l’écart</h3><p class="muted">Le compartiment est séparé de la cellule par une couche isolante.</p></div>
+        <div class="card"><h3>Aimants maîtrisés</h3><p class="muted">Placés pour ne pas gêner vos cartes sans contact, avec une feuille de blindage.</p></div>
+        <div class="card"><h3>Chaleur contenue</h3><p class="muted">Le boîtier en aluminium dissipe la chaleur pendant la recharge.</p></div>
+      </div>
+      <p class="muted reveal" style="margin-top:1.5rem;font-size:.92rem">Conçu pour respecter les exigences européennes (marquage CE) applicables aux batteries portables. Nous déconseillons d’y ranger des cartes à piste magnétique.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section center" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title" class="reveal">Prêt à tout emporter en un geste ?</h2>
+      <p class="lead reveal">Choisissez votre modèle d’iPhone et découvrez le module.</p>
+      <div class="btn-row reveal" style="justify-content:center;margin-top:2rem"><a class="btn" href="boutique.html">Voir la boutique</a></div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="2" width="20" height="22" rx="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 7v12M13 7v12M17 7v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>SILLON</span></a>
+        <p style="margin-top:1rem;max-width:32ch">Accessoires premium pour iPhone, conçus pour réunir l’essentiel en un seul geste.</p>
+      </div>
+      <div>
+        <h2>Boutique</h2>
+        <ul><li><a href="boutique.html">Tous les produits</a></li><li><a href="index.html#concept">Notre concept</a></li><li><a href="panier.html">Panier</a></li><li><a href="compte.html">Mon compte</a></li></ul>
+      </div>
+      <div>
+        <h2>Aide</h2>
+        <ul><li><a href="faq.html">FAQ</a></li><li><a href="livraison-retours.html">Livraison et retours</a></li><li><a href="contact.html">Contact</a></li><li><a href="a-propos.html">À propos</a></li></ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul><li>contact@sillon.example</li><li>Réponse sous 48 h</li></ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© <span id="year">2026</span> Sillon (projet étudiant) — Projet de cours fictif, aucune vente réelle.</span>
+      <span><a href="legal-mentions.html">Mentions légales</a> · <a href="legal-cgv.html">CGV</a> · <a href="legal-privacy.html">Confidentialité</a></span>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="home.js" defer></script>
+</body>
+</html>
